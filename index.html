@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlurFit Gym</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="gym.css">
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <div class="logo">Blur<span>Fit</span></div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <!-- <li id="authLink"><a href="login.html">Login / Sign Up</a></li> -->
+            <li id="userMenu" style="display: none;">
+                <div class="user-dropdown">
+                    <span id="userName"></span>
+                    <button id="logoutBtn" class="logout-btn">Logout</button>
+                </div>
+            </li>
+        </ul>
+        <!-- <div class="menu-btn" onclick="toggleMenu()">&#9776;</div> -->
+        <div class="menu-btn" id="menuBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Train Hard. <span>Stay Strong.</span></h1>
+        <p>Become the best version of yourself</p>
+        <a href="#pricing" class="btn">Join Now</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Us</h2>
+    <p>BlurFit Gym is your number one fitness destination for results-driven workouts, personalized programs, and expert coaching.</p>
+</section>
+
+<section class="programs" id="programs">
+    <h2>Our Programs</h2>
+    <div class="program-grid">
+        <div class="program-card">
+            <img src="Image/weight training.jpg" alt="weight training">
+            <h3>Weight Training</h3>
+        <p>Build strength and muscle with guided workouts.</p>
+    </div>
+        <div class="program-card">
+            <img src="Image/cardio fitness.jpg" alt="cardio fitness">
+            <h3>Cardio Fitness </h3>
+        <p>Improve endurance and burn calories fast.</p>
+    </div>
+        <div class="program-card">
+            <img src="Image/yoga.jpg" alt="Yoga">
+            <h3>Yoga</h3>
+        <p>Increase flexibility, balance and mental focus</p>
+    </div>
+        <div class="program-card">
+            <img src="Image/personal training.jpg" alt="personal training">
+            <h3>Personal Training</h3>
+        <p>One on one coaching for faster results</p>
+    </div>
+    </div>
+</section>
+
+<section class="pricing" id="pricing">
+    <h2>Membership Plans</h2>
+    <p class="pricing-subtext">Choose a plan that fits your fitness goals</p>
+
+    <div class="pricing-grid">
+        <div class="price-card featured">
+            <h3>Basic</h3>
+            <div class="price">₦10,000 <span>/ month</span></div>
+
+            <ul>
+                <li>Gym Access</li>
+                <li>Free Drinking Water</li>
+                <li>Locker Access</li>
+            </ul>
+
+            <button class="price-btn" data-plan="Basic" data-amount="10000">Get Started</button>
+        </div>
+
+        <div class="price-card featured">
+            <div class="badge"></div>
+            <h3>Standard</h3>
+            <div class="price">₦20,000 <span>/ month</span></div>
+
+            <ul>
+                <li>Full Gym Access</li>
+                <li>Trainer Support</li>
+                <li>Group Classes</li>
+            </ul>
+
+            <button class="price-btn" data-plan="Standard" data-amount="20000">Get Started</button>
+        </div>
+
+        <div class="price-card featured">
+            <h3>Premium</h3>
+            <div class="price">₦35,000 <span>/ month</span></div>
+
+            <ul>
+                <li>Personal Trainer</li>
+                <li>Nutrition Plan</li>
+                <li>Priority Support</li>
+            </ul>
+
+            <button class="price-btn" data-plan="Premium" data-amount="35000">Get Started</button>   
+
+        </div>
+    </div>
+</section>
+
+<section class="trainers" id="trainers">
+    <h2>Meet Our Trainers</h2>
+    <div class="trainer-grid">
+        <div class="trainer-card">
+            <img src="Image/coach 1.jpg" alt="Coach Alex">
+            <h3>Coach Alex</h3>
+        <p>Strength & Conditioning</p>
+    </div>
+        <div class="trainer-card">
+            <img src="Image/coach 2.jpg" alt="Coach Sarah">
+            <h3>Coach Sarah</h3>
+        <p>Cardio & Weight Loss</p>
+    </div>
+        <div class="trainer-card">
+            <img src="Image/coach 3.jpg" alt="Coach John">
+            <h3>Coach John</h3>
+        <p>Personal Training</p>
+    </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: oluwasolafavour61@gmail.com | Phone: +234 8068564419</p>
+    <a href="https://wa.me/2348068564419" target="_blank" class="blur">
+    Chat on WhatsApp
+</a> <br> <br> <br>
+
+    <a href="Get Started" class="btn">Get Started</a>
+</section>
+
+<footer>
+    <p>© 2026 BlurFit Gym. All Rights Reserved.</p>
+</footer>
+<script src="gym.js"></script>
+</body>
+</html>
